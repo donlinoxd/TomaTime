@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pomodoro_red">#E53935</color>
+    <color name="pomodoro_red_dark">#B71C1C</color>
+    <color name="pomodoro_green">#43A047</color>
+    <color name="pomodoro_blue">#1E88E5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Widget: Focus (tomato red) -->
+    <color name="widget_focus_bg">#C62828</color>
+
+    <!-- Widget: Short break (green) -->
+    <color name="widget_break_bg">#1B5E20</color>
+
+    <!-- Widget: Long break (blue) -->
+    <color name="widget_long_break_bg">#0D47A1</color>
+
+    <!-- Widget: Text & overlays -->
+    <color name="widget_white">#FFFFFF</color>
+    <color name="widget_white_high">#FFFFFFFF</color>
+    <color name="widget_white_mid">#CCFFFFFF</color>
+    <color name="widget_white_low">#4DFFFFFF</color>
+    <color name="widget_white_verylow">#1AFFFFFF</color>
+</resources>

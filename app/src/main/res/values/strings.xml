@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pomodoro</string>
+    <string name="timer_channel_name">Pomodoro Timer</string>
+    <string name="alert_channel_name">Pomodoro Alerts</string>
+    <string name="summary_channel_name">Daily Summary</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="skip">Skip</string>
+    <string name="stop">Stop</string>
+    <string name="focus_session">Focus Session</string>
+    <string name="short_break">Short Break</string>
+    <string name="long_break">Long Break</string>
+    <string name="widget_description">Pomodoro Timer Widget</string>
+</resources>
